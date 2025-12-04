@@ -1,0 +1,1 @@
+export const url = "https://mini-fullstack-app-d4ef5-default-rtdb.asia-southeast1.firebasedatabase.app/";
